@@ -1,0 +1,20 @@
+{
+  "name": "vonage_verify_legacy",
+  "package": "vonage-verify-legacy",
+  "version": "1.0.0",
+  "title": "مكتبة vonage_verify_legacy — مكتبة vonage_verify_legacy للغة APL للغة APL",
+  "description": "مكتبة vonage_verify_legacy للغة APL. كلمات عربية للغة APL تلف حزمة vonage_verify_legacy.",
+  "entry": "vonage_verify_legacy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vonage-verify-legacy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vonage_verify_legacy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vonage_verify_legacy"
+}
