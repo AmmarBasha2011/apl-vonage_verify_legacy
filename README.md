@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة vonage_verify_legacy للغة APL
 
 مكتبة vonage_verify_legacy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vonage_verify_legacy`.
